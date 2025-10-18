@@ -19,8 +19,8 @@ https://github.com/user-attachments/assets/eb211db2-5182-4a72-a6cc-e5b21dbb387c
 	ScreenShots
 </h1>
 <p align="center">
-	<img src="https://github.com/ShahrozAtiq/Social-Media-App/blob/main/1.jpg">
-	<img src="https://github.com/ShahrozAtiq/Social-Media-App/blob/main/2.jpg">
+	<img src="https://github.com/ShahrozAtiq/Memeland-Socail-Media-App-React-Native/blob/main/1.png">
+	<img src="https://github.com/ShahrozAtiq/Memeland-Socail-Media-App-React-Native/blob/main/2.png">
 </p>
 
 
